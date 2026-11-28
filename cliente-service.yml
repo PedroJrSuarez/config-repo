@@ -1,0 +1,14 @@
+spring:
+  application:
+    name: cliente-service
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: true
+    defer-datasource-initialization: true
+  sql:
+    init:
+      mode: always
+
+mensaje:
+  texto: Configuración obtenida desde Config Server para Cliente Service

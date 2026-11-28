@@ -1,0 +1,10 @@
+server:
+  port: 9094
+
+spring:
+  application:
+    name: cliente-service
+  datasource:
+    url: jdbc:mysql://servidor/bd_cliente_prod
+    username: root
+    password:

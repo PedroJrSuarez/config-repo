@@ -1,0 +1,10 @@
+server:
+  port: 9092
+
+spring:
+  application:
+    name: categoria-service
+  datasource:
+    url: jdbc:mysql://servidor/bd_categoria_prod
+    username: root
+    password:

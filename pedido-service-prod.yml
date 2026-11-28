@@ -1,0 +1,10 @@
+server:
+  port: 9095
+
+spring:
+  application:
+    name: pedido-service
+  datasource:
+    url: jdbc:mysql://servidor/bd_pedido_prod
+    username: root
+    password:
